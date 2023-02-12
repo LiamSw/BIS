@@ -8,21 +8,23 @@
     <h2>User list</h2>
     <table>
         <tr>
+            <td>Id</td>
             <th>Username</th>
             <th>Email</th>
             <th></th>
         </tr>
     {% for user in users %}
         <tr>
+            <td>{{ user.id }}</td>
             <td>{{ user.username }}</td>
             <td>{{ user.email }}</td>
-            <td><a href="{{ url_for("user_delete", id=user.id) }}">Delete</a></td>
+            <td><a href="{{ url_for("user.user_delete", id=user.id) }}">Delete</a></td>
         </tr>
     {% endfor %}
     </table>
 
     <h2>New user</h2>
-    <form method="post" action="{{ url_for("user_create") }}">
+    <form method="post" action="{{ url_for("user.user_create") }}">
         <div>
             <label for="username">Username: </label>
             <input name="username" id="username" type="text" />
