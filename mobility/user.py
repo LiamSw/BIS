@@ -3,31 +3,26 @@ from flask import (
 )
 from werkzeug.exceptions import abort
 
-from mobility.db import get_db
+from mobility.models.user import User
+from mobility.models.user import get_user_list,search_by_email
 
 bp = Blueprint('user', __name__)
 
 # Define the routes code
 @bp.route('/')
 def user_list():
-    db = get_db()
-    users = db.execute('SELECT * FROM users ORDER BY username')
+    users = get_user_list()
     return render_template("base.html", users=users)
 
 @bp.route("/create", methods=["POST"])
 def user_create():
-    db = get_db()
-    if not len(db.execute('SELECT * FROM users WHERE email=?', request.form["email"]).fetchall()):
-        db.execute("INSERT INTO users(username, email) VALUES(?, ?)" , (request.form["username"], request.form["email"]))
-        db.commit()
+    if not len(search_by_email(request.form["email"])):
+        u = User(request.form["username"], request.form["email"])
+        u.save()
     return redirect(url_for("user.user_list"))
 
 @bp.route("/delete/<int:id>")
 def user_delete(id):
-    db = get_db()
-    print(id)
-    print(type(id))
-    db.execute("DELETE FROM users WHERE id=?", (id,))
-    db.commit()
+    user = User.get(id)
+    user.delete()
     return redirect(url_for("user.user_list"))
-
