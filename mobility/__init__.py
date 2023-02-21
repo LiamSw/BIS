@@ -33,6 +33,9 @@ def create_app(test_config=None):
 
     from . import db
     db.init_app(app)
+
+    from . import membre
+    app.register_blueprint(membre.bp)
     
     with app.app_context():
         db.init_db()
