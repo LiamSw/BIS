@@ -7,3 +7,7 @@ dp = Blueprint('membre', __name__)
 @dp.route('/Laura')
 def Laura():
     return render_template("laura.html")
+
+@dp.route('/Loan')
+def Loan():
+    return render_template("loan.html")
