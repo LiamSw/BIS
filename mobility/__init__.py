@@ -1,5 +1,5 @@
 import os
-from flask import Flask
+from flask import Flask, render_template
 
 def create_app(test_config=None):
     # create and configure the app
@@ -30,6 +30,9 @@ def create_app(test_config=None):
     @app.route('/hello')
     def hello():
         return 'Hello, World!'
+    @app.route("/kris")
+    def kris():
+        return render_template("kris.html")
 
     from . import db
     db.init_app(app)
