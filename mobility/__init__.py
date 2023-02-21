@@ -27,12 +27,13 @@ def create_app(test_config=None):
         pass
 
     # a simple page that says hello
-    @app.route('/hello')
-    def hello():
-        return 'Hello, World!'
     @app.route("/kris")
     def kris():
         return render_template("kris.html")
+
+    @app.route('/hello')
+    def hello():
+        return 'Hello, World!'
 
     from . import db
     db.init_app(app)
