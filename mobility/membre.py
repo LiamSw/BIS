@@ -15,3 +15,7 @@ def Loan():
 @bp.route("/Kris")
 def Kris():
     return render_template("kris.html")
+
+@bp.route('/nhocq')
+def Nicolas():
+    return render_template('nhocq.html')
