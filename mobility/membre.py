@@ -12,6 +12,6 @@ def Laura():
 def Loan():
     return render_template("loan.html")
 
-@app.route("/kris")
+@bp.route("/kris")
 def kris():
     return render_template("kris.html")
