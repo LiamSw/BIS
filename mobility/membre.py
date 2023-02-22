@@ -4,7 +4,7 @@ from flask import (
 
 bp = Blueprint('membre', __name__)
 
-bp.route('/Laura')
+@bp.route('/Laura')
 def Laura():
     return render_template("laura.html")
 
