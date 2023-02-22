@@ -31,16 +31,20 @@ def create_app(test_config=None):
     def kris():
         return render_template("kris.html")
 
+    @app.route("/Laura")
+    def Laura():
+        return render_template("laura.html")
+
+    @app.route("/Loan")
+    def Loan():
+        return render_template("loan.html")
+
     @app.route('/hello')
     def hello():
         return 'Hello, World!'
 
     from . import db
     db.init_app(app)
-
-    from . import membre
-    app.register_blueprint(membre.bp)
-
   
     with app.app_context():
         db.init_db()
