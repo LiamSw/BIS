@@ -11,8 +11,8 @@ bp = Blueprint('user', __name__)
 # Define the routes code
 @bp.route('/')
 def user_list():
-    users = get_user_list()
-    return render_template("base.html", users=users)
+    #users = get_user_list()
+    return render_template("base.html")
 
 @bp.route("/create", methods=["POST"])
 def user_create():
