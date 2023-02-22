@@ -27,3 +27,26 @@
     /*background:radial-gradient(#152238, #192841, #1c2e4a);*/
     background:radial-gradient(white, red);
 }
+
+.img1 {
+    margin: auto;
+    display: block;
+    clip-path: ellipse(60% 30%);
+    height: 300px;
+}
+
+.img2 {
+    display: block;
+    width: 20%;
+    height: 25%;
+    margin: auto;
+}
+
+.Liam {
+    color: aliceblue;
+    background-color: #373737;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+}

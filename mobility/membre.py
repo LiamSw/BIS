@@ -19,3 +19,7 @@ def Kris():
 @bp.route('/nhocq')
 def Nicolas():
     return render_template('nhocq.html')
+
+@bp.route('/Liam')
+def Liam():
+    return render_template('liam.html')
