@@ -11,3 +11,7 @@ def Laura():
 @bp.route('/Loan')
 def Loan():
     return render_template("loan.html")
+
+@app.route("/kris")
+def kris():
+    return render_template("kris.html")
