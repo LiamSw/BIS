@@ -26,4 +26,7 @@ def create_app(test_config=None):
     from . import dero
     app.register_blueprint(dero.bp)
 
+    from . import city
+    app.register_blueprint(city.bp)
+
     return app

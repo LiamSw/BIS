@@ -31,7 +31,7 @@
             <ul class="le_sous-menu">
             {% block content %}
                 {% for element in citiesList %}
-                    <li><a href="{{url_for('index.index')}}">{{ element[0] }}</a></li>
+                    <li><a href="{{url_for('ville.Cities')}}">{{ element[0] }}</a></li>
                 {% endfor %}
             {% endblock %}
             </ul>
