@@ -8,17 +8,17 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"> 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
-    <title>main page</title>
+    <title>Projet2 Groupe04</title>
 </head>
 
 <header>
     <div class="navbar">
         <img src="{{url_for('static', filename='logoUcl.png')}}" alt="ucl-logo">
         <ul>
-            <li><a href="index.html">Accueil</a></li>
+            <li><a href="{{url_for('index.index')}}">Accueil</a></li>
             <li><a href="{{url_for('prst.Presentation')}}">Présentation</a>
             <li><a href="{{url_for('stats.Statistique')}}">Statistique</a>
-            <li><a href="{{url_for('dero.Deroule')}}">information</a>
+            <li><a href="{{url_for('dero.Deroule')}}">Information</a>
         </ul>
     </div>
 </header>
@@ -29,9 +29,11 @@
           <li class="le_menu_deroulant">
             <a href="#">Villes</a>
             <ul class="le_sous-menu">
-              <li><a href="#">Liège</a></li>
-              <li><a href="#">Bruxelles</a></li>
-              <li><a href="#">Namur</a></li>
+            {% block content %}
+                {% for element in citiesList %}
+                    <li><a href="{{url_for('index.index')}}">{{ element[0] }}</a></li>
+                {% endfor %}
+            {% endblock %}
             </ul>
           </li>
     </nav>

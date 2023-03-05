@@ -4,9 +4,10 @@ from flask import (
 
 bp = Blueprint('index', __name__)
 
+from mainProject.requests import *
+
+
 # Define the routes code
 @bp.route('/')
 def index():
-    #users = get_user_list()
-    return render_template("index.html")
-
+      return render_template("index.html", citiesList=getCities(get_db_connection()))

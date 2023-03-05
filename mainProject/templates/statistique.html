@@ -21,28 +21,31 @@
         </thead>
         <tbody>
         <!-- Ici mettre le nom de la ville, ensuite le nombre de rue !-->
+        {% block content %}
+          {% for element in nbrStreetPerCity %}
           <tr>
-            <th scope="row">Exp: lln</th>
-            <td>Exp: 280 rues</td>
+            <th scope="row">{{ element[1] }}</th>
+            <td>{{ nbrStreetPerCity[element] }}</td>
           </tr>
-          <tr>
-            <th scope="row">?</th>
+          {% endfor %}
+          <!--<tr>
+            <th scope="row">Namur</th>
             <td>?</td>
           </tr>
 
           <tr>
-            <th scope="row">?</th>
+            <th scope="row">Liège</th>
             <td>?</td>
-            </tr>
+            </tr>-->
         </tbody>
         <tfoot>
           <tr>
             <th scope="row" colspan="2">Nombre total de rues</th>
-            <td colspan="2">370</td>
+            <td colspan="2">{{ nbrStreet }}</td>
           </tr>
           <tr>
             <th scope="row" colspan="2">Nombre total de villes</th>
-            <td colspan="2">2</td>
+            <td colspan="2"> {{ nbrCity }}</td>
           </tr>
           </tfoot>
       </table>
@@ -57,27 +60,25 @@
     <tr>
         <th>Classement</th>
         <th>Ville</th>
-        <th>Moyenne</th>
+        <th>Nombre Cycliste</th>
     </tr>
-    <!-- Exemple
-        <tr>
-        <td>Top 1</td>
-        <td>Lln</td>
-        <td>28</td>
-    </tr>!-->
-    <tr>
-        <td>Top 1</td>
-        <td>?</td>
-        <td>?</td>
-    </tr>
-    <tr>
+      {% for element in nbrCyclist %}
+      <tr>
+          <td>Top n</td>
+          <td>{{ element[1] }}</td>
+          <td>{{nbrCyclist[element] }}</td>
+      </tr>
+      {% endfor %}
+    {% endblock %}
+    <!--<tr>
         <td>Top 2</td>
         <td>?</td>
-        <td>?s</td>
+        <td>?</td>
     </tr>
     <tr>
         <td>Top 3</td>
         <td>?</td>
         <td>?</td>
-    </tr>
+    </tr>-->
 </table>
+        

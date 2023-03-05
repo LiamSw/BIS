@@ -4,8 +4,10 @@ from flask import (
 
 bp = Blueprint('stats', __name__)
 
+from mainProject.requests import *
+
 @bp.route('/Statistique')
 def Statistique():
-    #lien pour la page des statistiques
-    return render_template("statistique.html")
+    return render_template("statistique.html", nbrStreetPerCity=getNbrStreetPerCity(get_db_connection()), nbrCity=getNumberOfCity(get_db_connection()), nbrStreet=getNumberOfStreet(get_db_connection()), nbrCyclist=getNumberOfCyclist(get_db_connection()))
+
 
