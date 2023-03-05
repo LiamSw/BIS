@@ -1,27 +1,41 @@
 <!DOCTYPE html>
-<html>
-  <head>
-    <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='/style_presentation.css') }}">
-    <meta charset="utf-8">
-    <title>Présentation</title>
-  </head>
-  <body>
-
-    <h1>Présentation des membres du groupe 04</h1>
-      
-      <img class="nezuko" src="{{url_for('static', filename='nezuko.png')}}" alt="Nezuko-chan"/>
-      <h3>Laura Morcov</h3>
-
-      <img src="{{url_for('static', filename='Screenshot_20230220_213916.jpg')}}" alt="Photo de moi" class="img1">
-      <h3>Liam Sawadogo</h3>
-
-      <img class="Loan_Massonnet" src="{{url_for('static', filename='WP3.jpg')}}" alt="Tokyo">
-      <h3>Loan Massonnet</h3>
-
-      <img class="Nicolas_Hocq" src="{{url_for('static', filename='nhocq.jpg')}}" />
-      <h3>Nicolas Hocq</h3>
-
-      <img class="Krisclasse" src="{{url_for('static', filename='IMG_20221121_150259.jpg')}}" alt="Kris_image"/>
-      <h3>Kris Mercier</h3>
-  </body>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='/style_presentation.css') }}">
+        <link rel="preconnect" href="https://fonts.googleapis.com"> 
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+        <title>main page</title>
+    </head>
+    <header>
+        <h1>La présentation des membres</h1>
+        <article class="container"></article>
+            <img class="nezuko" src="{{url_for('static', filename='nezuko.png')}}" alt="Nezuko-chan"/>
+            <h2> Laura Morcov </h2>
+            <p>Ici, mettre le texte</p>
+                
+        </article>
+        <article class="liamm"></article>
+            <img class="nezuko" src="{{url_for('static', filename='Screenshot_20230220_213916.jpg')}}" alt="Nezuko-chan"/>
+            <h2> Liam Sawadogo </h2>
+            <p>Ici, mettre le texte</p>
+            <img class="Loan_Massonnet" src="{{url_for('static', filename='WP3.jpg')}}" alt="Tokyo">
+            <h2>Loan Massonnet</h2>
+            <p>Ici, mettre le texte</p>
+            <img class="Nicolas_Hocq" src="{{url_for('static', filename='nhocq.jpg')}}" />
+            <h2>Nicolas Hocq</h2>
+            <p>Ici, mettre le texte</p>
+        </article>
+        <article class="Kris"></article>
+            <img class="Krisclasse" src="{{url_for('static', filename='IMG_20221121_150259.jpg')}}" alt="Kris_image"/>
+            <h2>Kris Mercier</h2>
+            <p>Je suis en Bac1 en sciences informatiques. J'ai 19 ans.</p>
+        </article>
+    </header>
+    <body>
+</body>
 </html>
+

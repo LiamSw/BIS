@@ -26,17 +26,8 @@
           <tr>
             <th scope="row">{{ element[1] }}</th>
             <td>{{ nbrStreetPerCity[element] }}</td>
-          </tr>
           {% endfor %}
-          <!--<tr>
-            <th scope="row">Namur</th>
-            <td>?</td>
           </tr>
-
-          <tr>
-            <th scope="row">Liège</th>
-            <td>?</td>
-            </tr>-->
         </tbody>
         <tfoot>
           <tr>
@@ -60,7 +51,7 @@
     <tr>
         <th>Classement</th>
         <th>Ville</th>
-        <th>Nombre Cycliste</th>
+        <th>Moyenne</th>
     </tr>
       {% for element in nbrCyclist %}
       <tr>
@@ -70,15 +61,5 @@
       </tr>
       {% endfor %}
     {% endblock %}
-    <!--<tr>
-        <td>Top 2</td>
-        <td>?</td>
-        <td>?</td>
-    </tr>
-    <tr>
-        <td>Top 3</td>
-        <td>?</td>
-        <td>?</td>
-    </tr>-->
 </table>
         

@@ -27,6 +27,11 @@ table {
     padding: 20px;
   }
 */
+td { text-align: center }
+
+table{
+    margin:auto;
+    }
 
 td, th {
     border: 1px solid black;
