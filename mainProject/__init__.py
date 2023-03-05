@@ -31,5 +31,21 @@ def create_app(test_config=None):
     def hello():
         return 'Hello, World!'
 
+    from . import prst
+    app.register_blueprint(prst.bp)
+     
+    from . import stats
+    app.register_blueprint(stats.bp)
+
+    from . import dero
+    app.register_blueprint(dero.bp)
+
+    from . import db
+    db.init_app(app)
+    
+    with app.app_context():
+        db.init_db()
+
+    return app
 
     return app

@@ -1,0 +1,39 @@
+/* espacement */
+/* C'est pour aider à mieux faire le tableau, ici pour l'ugrade
+table {
+    table-layout: fixed;
+    width: 100%;
+    border-collapse: collapse;
+    border: 3px solid rgb(207, 99, 5);
+  }
+  
+  thead th:nth-child(1) {
+    width: 30%;
+  }
+  
+  thead th:nth-child(2) {
+    width: 20%;
+  }
+  
+  thead th:nth-child(3) {
+    width: 15%;
+  }
+  
+  thead th:nth-child(4) {
+    width: 35%;
+  }
+  
+  th, td {
+    padding: 20px;
+  }
+*/
+
+td, th {
+    border: 1px solid black;
+    padding: 15px;
+}
+
+  td, th {
+    border: 1px solid black;
+    padding: 15px;
+}

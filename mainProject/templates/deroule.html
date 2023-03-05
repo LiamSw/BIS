@@ -1,0 +1,7 @@
+<label for="ville">Choisir une ville:</label>
+<select id="ville" name="ville">
+<option value=""> </option>
+{% for ville in villes %}
+    <option value="{{ ville.code_postal }}" {% if selectedVille == ville.code_postal %}selected{% endif %}>{{ ville.nom }}</option>
+{% endfor %}
+</select>

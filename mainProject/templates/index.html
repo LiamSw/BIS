@@ -16,7 +16,9 @@
         <img src="{{url_for('static', filename='logoUcl.png')}}" alt="ucl-logo">
         <ul>
             <li><a href="index.html">Accueil</a></li>
-            <li><a href="index.html">Présentation</a></li>
+            <li><a href="{{url_for('prst.Presentation')}}">Présentation</a>
+            <li><a href="{{url_for('stats.Statistique')}}">Statistique</a>
+            <li><a href="{{url_for('dero.Deroule')}}">information</a>
         </ul>
     </div>
 </header>
