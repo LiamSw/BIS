@@ -1,5 +1,6 @@
 import os
 from flask import Flask
+from mainProject.init_db import generateDB
 
 def create_app(test_config=None):
     # create and configure the app
@@ -7,6 +8,8 @@ def create_app(test_config=None):
     app.config.from_mapping(
         SECRET_KEY='dev',
     )
+
+    generateDB()    # On initilise la DB quand le site se charge
 
     from . import index
     app.register_blueprint(index.bp)

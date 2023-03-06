@@ -22,25 +22,58 @@
                 <li class="le_menu_deroulant">
                     <a href="#">Rues</a>
                     <ul class="le_sous-menu">
+                        <!-- On prend la listes des rues de la base de donnée et on les affiche à l'utilisateur dans un menu déroulant, ses choix sont enregistres dans 2 variables et sont transmis à la page suivante-->
                     {% block content %}
-                        {% for element in citiesList %}
-                            <li><a href="{{url_for('ville.Cities')}}">{{ element[0] }}</a></li>
+                        {% for element in listRoads %}
+                            <li><a href="{{url_for('ville.Cities', cityChoice = cityChoice, streetChoice = element[0])}}">{{ element[0] }}</a></li>
                         {% endfor %}
                     {% endblock %}
                     </ul>
                 </li>
             </nav>
         </p>
-        <h1>Les données de la ville de "nom de la ville"</h1>
+        <h1>Présentation des statisques par rapport aux données de Telraam </h1>
+        <p>  
+        <table>
+            <!-- On affiche le nom de la ville choisie -->
+            <h1>Les données de la ville de {{ cityChoice }}</h1>
+            <thead>
+                <tr>
+                <th scope="col">Nom de la ville</th>
+                <th scope="col">Code postal</th>
+                <th scope="col">Lourd</th>
+                <th scope="col">Voiture</th>
+                <th scope="col">Velo</th>
+                <th scope="col">Piéton</th>
+                </tr>
+            </thead>
+            <tbody>
+            <!-- On affiche toutes les statistiques sur la ville choisie !-->
+                <tr>
+                <td>{{ cityChoice }}</td>
+                <td>{{ getData[0] }}</td>
+                <td>{{ getData[1][2] }}</td>
+                <td>{{ getData[1][3] }}</td>
+                <td>{{ getData[1][0] }}</td>
+                <td>{{ getData[1][1] }}</td>
+                </tr>
+            </tbody>
+            </table>
+        </p> 
+        <br>
+        <br>
+
+
         <p>
+            <!-- On affiche le nom de la rue choisie-->
+            <h1>Les données de la rue : {{ streetChoice }}</h1>
             <table>
                 <tr>
-                    <th>date</th>
-                    <th>lourd</th>
-                    <th>voiture</th>
-                    <th>velo</th>
-                    <th>pieton</th>
-                    <th>v85*</th>
+                    <th>Date</th>
+                    <th>Lourd</th>
+                    <th>Voiture</th>
+                    <th>Velo</th>
+                    <th>Piéton</th>
                 </tr>
 
                 <tr>
@@ -49,12 +82,10 @@
                     <td>?</td>
                     <td>?</td>
                     <td>?</td>
-                    <td>?</td>
                 </tr>
 
                 <tr>
                     <th scope="col">Mardi</th>
-                    <td>?</td>
                     <td>?</td>
                     <td>?</td>
                     <td>?</td>
@@ -67,20 +98,9 @@
                     <td>?</td>
                     <td>?</td>
                     <td>?</td>
-                    <td>?</td>
                 </tr>
                 <tr>
                     <th scope="col">Jeudi</th>
-                    <td>?</td>
-                    <td>?</td>
-                    <td>?</td>
-                    <td>?</td>
-                    <td>?</td>
-                </tr>
-
-                <tr>
-                    <th scope="col">Mardi</th>
-                    <td>?</td>
                     <td>?</td>
                     <td>?</td>
                     <td>?</td>
@@ -93,12 +113,19 @@
                     <td>?</td>
                     <td>?</td>
                     <td>?</td>
+
+                </tr>
+
+                <tr>
+                    <th scope="col">Samedi</th>
+                    <td>?</td>
+                    <td>?</td>
+                    <td>?</td>
                     <td>?</td>
                 </tr>
 
                 <tr>
                     <th scope="col">Dimanche</th>
-                    <td>?</td>
                     <td>?</td>
                     <td>?</td>
                     <td>?</td>

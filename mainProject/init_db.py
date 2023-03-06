@@ -1,8 +1,9 @@
 import sqlite3
 
+# Fichier ajouter pour la génération des valeurs depuis le fichier CSV dans la db créer
 
 def generateDB():
-    connection = sqlite3.connect('mainProject/database.db')
+    connection = sqlite3.connect('mainProject/database.db') #On se connecte à notre DB
 
     with open('mainProject/dataBase.sql') as f:
         connection.executescript(f.read())
@@ -11,7 +12,7 @@ def generateDB():
         
     cur = connection.cursor()
 
-    with open('mainProject/ugly_csv.csv') as file:
+    with open('mainProject/ugly_csv.csv') as file:      #On ouvre notre fichier CSV, on retire la virgule et chaque élément présent espacé par la virgule se retrouvera assiocié à la valeur dans sa table correspondante
         next(file)
         for line in file:
             line = line.split(',')
@@ -22,5 +23,5 @@ def generateDB():
                 cur.execute('INSERT OR IGNORE INTO vitesse(rue_id, date, tranche_de_vitesse,proportion) VALUES (?,?,?,?)', (line[3], line[4], line[9], line[10]))
 
 
-    connection.commit()
-    connection.close()
+    connection.commit()     # On valide les modifications
+    connection.close()      # On ferme la connexion avec la DB

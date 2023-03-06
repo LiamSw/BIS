@@ -28,9 +28,10 @@
           <li class="le_menu_deroulant">
             <a href="#">Villes</a>
             <ul class="le_sous-menu">
+            <!-- Block content qui permet d'affichier la liste des villes présentes dans la base de donnée à l'utilisateur dans le menu déroulant, son choix est enregistre dans la varible cityChoice pour être utilisé dans la page suivante-->
             {% block content %}
                 {% for element in citiesList %}
-                    <li><a href="{{url_for('ville.Cities')}}">{{ element[0] }}</a></li>
+                    <li><a href="{{url_for('ville.Cities', cityChoice = element[0])}}">{{ element[0] }}</a></li>
                 {% endfor %}
             {% endblock %}
             </ul>
