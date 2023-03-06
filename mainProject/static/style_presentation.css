@@ -1,6 +1,57 @@
+
+
+  
+  .navbar img {
+    width:25%;
+    flex:auto;
+  }
+
+  .navbar {
+    color: black;
+  }
+  
+  .navbar ul {
+    list-style-type: none;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    width: 1250px;
+    color:black;
+    margin-top: 30px;
+    flex:auto;
+  }
+  
+  .navbar li {
+    float: left;
+  }
+  
+  .navbar li a {
+    display: block;
+    color: black;
+    text-align: center;
+    padding: 14px 16px;
+    text-decoration: none;
+    width: 200px;
+    font-family: 'Karla', sans-serif;
+  }
+  
+  .navbar li a:hover{
+    background-color: black;
+    color:white;
+  }
+  
+  .navbar a {
+    text-decoration: none;
+    color: black;
+    font-weight: bold;
+    font-family:'Montserrat', sans-serif;
+  }
+
+
 H1 { text-align: center }
 h2 { text-align: center }
 P { text-align: center }
+
 
 body {
     background-color: #2778F3; /* Le fond de la page */

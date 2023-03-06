@@ -3,63 +3,130 @@
   <head>
     <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='/style_stat.css') }}">
     <meta charset="utf-8">
+    <div class="navbar">
+      <img src="{{url_for('static', filename='logoUcl.png')}}" alt="ucl-logo">
+      <ul>
+          <li><a href="{{url_for('index.index')}}">Accueil</a></li>
+          <li><a href="{{url_for('prst.Presentation')}}">Présentation</a>
+          <li><a href="{{url_for('stats.Statistique')}}">Statistique</a>
+      </ul>
+  </div>
     <title>Statistique</title>
   </head>
   <body>
-    <h1>Présentation des statisques par rapport aux données de ***** </h1>
-    <table>
-        <caption>
-            <h4>
-             nombre de rues par villes
-            </h4>
-        </caption>
-        <thead>
+    <h1>Présentation des statisques par rapport aux données de Telraam </h1>
+    <p>  
+      <table>
+        <caption>Les données de chaque villes</caption>
+          <thead>
+            <tr>
+              <th scope="col">nom de la ville</th>
+              <th scope="col">nom de la rue</th>
+              <th scope="col">identifiant de la rue</th>
+              <th scope="col">date</th>
+              <th scope="col">lourd</th>
+              <th scope="col">voiture</th>
+              <th scope="col">velo</th>
+              <th scope="col">pieton</th>
+              <th scope="col">histogramme_0_a_70plus</th>
+              <th scope="col">histogramme_0_a_120plus</th>
+              <th scope="col">v85</th>
+            </tr>
+          </thead>
+          <tbody>
+          <!-- Ici mettre le nom de la ville, ensuite le nombre de rue !-->
+            <tr>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+              <td>?</td>
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de villes</th>
+              <td colspan="2"> ? </td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de rues</th>
+              <td colspan="2"> ? </td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="2">Nombre de dates différents</th>
+              <td colspan="2"> ? </td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de véhicules lourd</th>
+              <td colspan="2"> ? </td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de voitures</th>
+              <td colspan="2"> ? </td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de piétons</th>
+              <td colspan="2"> ? </td>
+            </tr>
+            </tfoot>
+        </table>
+    </p> 
+    <p>  
+      <table>
+        <caption>Le nombre de rues par ville</caption>
+          <thead>
+            <tr>
+              <th scope="col">Ville</th>
+              <th scope="col">Le nombre de rue comptabilisé</th>
+            </tr>
+          </thead>
+          <tbody>
+          <!-- Ici mettre le nom de la ville, ensuite le nombre de rue !-->
+          {% block content %}
+            {% for element in nbrStreetPerCity %}
+            <tr>
+              <th scope="row">{{ element[1] }}</th>
+              <td>{{ nbrStreetPerCity[element] }}</td>
+            {% endfor %}
+            </tr>
+          </tbody>
+          <tfoot>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de rues</th>
+              <td colspan="2">{{ nbrStreet }}</td>
+            </tr>
+            <tr>
+              <th scope="row" colspan="2">Nombre total de villes</th>
+              <td colspan="2"> {{ nbrCity }}</td>
+            </tr>
+            </tfoot>
+        </table>
+    </p> 
+    <p>
+      <table>
+          <caption>Le top des villes les plus cyclables en fonction de la population</caption>
           <tr>
-            <th scope="col">Ville</th>
-            <th scope="col">Le nombre de rue comptabilisé</th>
+              <th>Classement</th>
+              <th>Ville</th>
+              <th>Moyenne</th>
           </tr>
-        </thead>
-        <tbody>
-        <!-- Ici mettre le nom de la ville, ensuite le nombre de rue !-->
-        {% block content %}
-          {% for element in nbrStreetPerCity %}
-          <tr>
-            <th scope="row">{{ element[1] }}</th>
-            <td>{{ nbrStreetPerCity[element] }}</td>
-          {% endfor %}
-          </tr>
-        </tbody>
-        <tfoot>
-          <tr>
-            <th scope="row" colspan="2">Nombre total de rues</th>
-            <td colspan="2">{{ nbrStreet }}</td>
-          </tr>
-          <tr>
-            <th scope="row" colspan="2">Nombre total de villes</th>
-            <td colspan="2"> {{ nbrCity }}</td>
-          </tr>
-          </tfoot>
+            {% for element in nbrCyclist %}
+            <tr>
+                <td>Top n</td>
+                <td>{{ element[1] }}</td>
+                <td>{{nbrCyclist[element] }}</td>
+            </tr>
+            {% endfor %}
+            {% endblock %}
       </table>
-      
-  </body>
+    </p>
+
+</body>
   
 </html>
-
-
-<table>
-    <caption>Le top des villes les plus cyclables en fonction de la population</caption>
-    <tr>
-        <th>Classement</th>
-        <th>Ville</th>
-        <th>Moyenne</th>
-    </tr>
-      {% for element in nbrCyclist %}
-      <tr>
-          <td>Top n</td>
-          <td>{{ element[1] }}</td>
-          <td>{{nbrCyclist[element] }}</td>
-      </tr>
-      {% endfor %}
-    {% endblock %}
-</table>
-        

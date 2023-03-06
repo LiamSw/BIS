@@ -27,11 +27,63 @@ table {
     padding: 20px;
   }
 */
+html{
+  background-color: rgb(205, 205, 205);
+}
+
+/* logo de l'ucl*/
+.navbar img {
+  width:25%;
+  flex:auto;
+}
+
+.navbar {
+  color: rgb(0, 0, 0);
+}
+
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  width: 1250px;
+  color:black;
+  margin-top: 30px;
+  flex:auto;
+}
+
+/* bouger la branche index*/
+.navbar li {
+  float: left;
+}
+
+.navbar li a {
+  display: block;
+  /* couleur lettre*/
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  width: 200px;
+  font-family: 'Karla', sans-serif;
+}
+
+.navbar li a:hover{
+  background-color: rgb(204, 10, 10);
+  color:white;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: black;
+  font-weight: bold;
+  font-family:'Montserrat', sans-serif;
+}
+
+H1 { text-align: center }
+
 td { text-align: center }
 
-table{
-    margin:auto;
-    }
 
 td, th {
     border: 1px solid black;
