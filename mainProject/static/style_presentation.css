@@ -1,0 +1,127 @@
+/* On modifie l'image de l'ucl afin de la bien la mettre*/
+.navbar img {
+  width:25%;
+  flex:auto;
+}
+
+/* ************************* */
+.navbar {
+  color: rgb(29, 202, 50);
+}
+
+/* On permet de mettre une plus belle mise en page*/
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  width: 1250px;
+  color:rgb(4, 174, 89);
+  margin-top: 30px;
+  flex:auto;
+}
+
+/* On s'occupe de la position de barre de menu, ici, elle sera à gauche*/
+.navbar li {
+  float: left;
+}
+
+/* On s'occupe de tt ce qui est des caractères de la banche menu, couleur, taille, ..*/
+.navbar li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  width: 200px;
+  font-family: 'Karla', sans-serif;
+}
+
+/* On s'occupe de la couleur de fond et de caractère lorsqu'on met sa sourie sur le mot de son choix*/
+.navbar li a:hover{
+  background-color: rgb(162, 32, 32);
+  color:white;
+}
+
+/* On s'occupe de la couleur et de la taille des caractère de base de la base de menu*/
+.navbar a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-family:'Montserrat', sans-serif;
+}
+
+/* La position du titre */
+H1 { text-align: center }
+
+/* La position du sous titre */
+h2 { text-align: center }
+
+/* La position du texte */
+P { text-align: center }
+
+/* Le fond et le texte de la page */
+body {
+    background-color: #2778F3; 
+    color: black;
+}
+
+
+/* Changer la talle de la photo*/
+.nezuko {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    margin: auto;
+    display: block;  
+}
+----------------
+/* Changer la talle de la photo*/
+.img1 {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    shape-outside: content-box;
+    margin: auto;
+    display: block;
+}
+
+/* Changer la talle de la photo*/
+.Loan_Massonnet {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    shape-outside: content-box;
+    margin: auto;
+    display: block;
+}
+
+/* Changer la talle de la photo*/
+.Nicolas_Hocq {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+    border-radius: 50%;
+    shape-outside: content-box;
+    margin: auto;
+    display: block;
+}
+
+.Kris p {
+  line-height: 2;
+  }
+
+/* Changer la talle de la photo*/
+.Krisclasse {
+width: 300px;
+height: 300px;
+object-fit: cover;
+border-radius: 50%;
+shape-outside: content-box;
+margin: auto;
+display: block;
+}
+

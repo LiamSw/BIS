@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8">
+        <meta http-equiv="X-UA-Compatible" content="IE=edge">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" type="text/css" href="{{ url_for('static',filename='/style_presentation.css') }}">
+        <link rel="preconnect" href="https://fonts.googleapis.com"> 
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
+        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
+        <title>main page</title>
+        <div class="navbar">
+            <img src="{{url_for('static', filename='logoUcl.png')}}" alt="ucl-logo">
+            <ul>
+                <li><a href="{{url_for('index.index')}}">Accueil</a></li>
+                <li><a href="{{url_for('prst.Presentation')}}">Présentation</a>
+                <li><a href="{{url_for('stats.Statistique')}}">Statistique</a>
+            </ul>
+        </div>
+    </head>
+    <header>
+        <h1>La présentation des membres</h1>
+        <article class="container"></article>
+            <img class="nezuko" src="{{url_for('static', filename='nezuko.png')}}" alt="Nezuko-chan"/>
+            <h2> Laura Morcov </h2>
+            <p></p>
+                
+        </article>
+        <article class="liamm"></article>
+            <img class="nezuko" src="{{url_for('static', filename='Screenshot_20230220_213916.jpg')}}" alt="Nezuko-chan"/>
+            <h2> Liam Sawadogo </h2>
+            <p>e</p>
+            <img class="Loan_Massonnet" src="{{url_for('static', filename='WP3.jpg')}}" alt="Tokyo">
+            <h2>Loan Massonnet</h2>
+            <p></p>
+            <img class="Nicolas_Hocq" src="{{url_for('static', filename='nhocq.jpg')}}" />
+            <h2>Nicolas Hocq</h2>
+            <p></p>
+        </article>
+        <article class="Kris"></article>
+            <img class="Krisclasse" src="{{url_for('static', filename='IMG_20221121_150259.jpg')}}" alt="Kris_image"/>
+            <h2>Kris Mercier</h2>
+            <p></p>
+        </article>
+    </header>
+    <body>
+</body>
+</html>
+

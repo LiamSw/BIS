@@ -8,18 +8,36 @@
     <link rel="preconnect" href="https://fonts.googleapis.com"> 
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin> 
     <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@600&display=swap" rel="stylesheet">
-    <title>main page</title>
+    <title>Projet2 Groupe04</title>
 </head>
 
 <header>
     <div class="navbar">
         <img src="{{url_for('static', filename='logoUcl.png')}}" alt="ucl-logo">
         <ul>
-            <li><a href="index.html">Accueil</a></li>
-            <li><a href="index.html">Présentation</a></li>
+            <li><a href="{{url_for('index.index')}}">Accueil</a></li>
+            <li><a href="{{url_for('prst.Presentation')}}">Présentation</a>
+            <li><a href="{{url_for('stats.Statistique')}}">Statistique</a>
         </ul>
     </div>
 </header>
 <body>
+<!-- Début du menu déroulant -->
+    <nav>
+        <ul>
+          <li class="le_menu_deroulant">
+            <a href="#">Villes</a>
+            <ul class="le_sous-menu">
+            <!-- Block content qui permet d'affichier la liste des villes présentes dans la base de donnée à l'utilisateur dans le menu déroulant, son choix est enregistre dans la varible cityChoice pour être utilisé dans la page suivante-->
+            {% block content %}
+                {% for element in citiesList %}
+                    <li><a href="{{url_for('ville.Cities', cityChoice = element[0])}}">{{ element[0] }}</a></li>
+                {% endfor %}
+            {% endblock %}
+            </ul>
+          </li>
+    </nav>
 </body>
 </html>
+
+<!-- Fin du menu déroulant -->
