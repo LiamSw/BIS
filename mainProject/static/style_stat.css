@@ -1,65 +1,34 @@
-/* espacement */
-/* C'est pour aider à mieux faire le tableau, ici pour l'ugrade
-table {
-    table-layout: fixed;
-    width: 100%;
-    border-collapse: collapse;
-    border: 3px solid rgb(207, 99, 5);
-  }
-  
-  thead th:nth-child(1) {
-    width: 30%;
-  }
-  
-  thead th:nth-child(2) {
-    width: 20%;
-  }
-  
-  thead th:nth-child(3) {
-    width: 15%;
-  }
-  
-  thead th:nth-child(4) {
-    width: 35%;
-  }
-  
-  th, td {
-    padding: 20px;
-  }
-*/
+/* On modifie couleur de fond de la page*/
 html{
-  background-color: rgb(205, 205, 205);
+  background-color: rgb(243, 239, 239);
 }
 
-/* logo de l'ucl*/
+/* On modifie l'image de l'ucl afin de la bien la mettre*/
 .navbar img {
   width:25%;
   flex:auto;
 }
 
-.navbar {
-  color: rgb(0, 0, 0);
-}
 
+/* On permet de mettre une plus belle mise en page*/
 .navbar ul {
   list-style-type: none;
   margin: 0;
   padding: 0;
   overflow: hidden;
   width: 1250px;
-  color:black;
+  color:rgb(4, 174, 89);
   margin-top: 30px;
   flex:auto;
 }
-
-/* bouger la branche index*/
+/* On s'occupe de la position de barre de menu, ici, elle sera à gauche*/
 .navbar li {
   float: left;
 }
 
+/* On s'occupe de tt ce qui est des caractères de la banche menu, couleur, taille, ..*/
 .navbar li a {
   display: block;
-  /* couleur lettre*/
   color: rgb(0, 0, 0);
   text-align: center;
   padding: 14px 16px;
@@ -68,29 +37,90 @@ html{
   font-family: 'Karla', sans-serif;
 }
 
+/* On s'occupe de la couleur de fond et de caractère lorsqu'on met sa sourie sur le mot de son choix*/
 .navbar li a:hover{
-  background-color: rgb(204, 10, 10);
+  background-color: rgb(162, 32, 32);
   color:white;
 }
 
+/* On s'occupe de la couleur et de la taille des caractère de base de la base de menu*/
 .navbar a {
   text-decoration: none;
-  color: black;
+  color: rgb(0, 0, 0);
   font-weight: bold;
   font-family:'Montserrat', sans-serif;
 }
 
+/* On s'occupe de la taille du rectangle qui contient le menu déroulant*/
+:root{
+  --la_hauteur-du_menu: 60px;
+}
+
+/* On s'occupe du tout, pour leur position et le style de caractère utilisé*/
+* {
+  margin: 0px;
+  padding: 0px;
+  font-family: 'Montserrat', sans-serif;
+}
+
+/* On s'occupe de la taille de caratère de rue*/
+nav {
+  width: 100%;
+  font-size: 18px;
+  position: sticky;
+  top: 0;
+}
+
+/* On s'occupe des ombres et la couleur dans le cadre de rue */
+nav > ul {
+  display: flex;
+  text-align: center;
+  box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.3);
+  height: var(--la_hauteur-du_menu);
+}
+ 
+
+/* On s'occupe de la couleur de fond du menu déroulant*/
+nav > ul > li {
+  background-color: rgb(255, 255, 255);
+  position: relative;
+  height: 100%;
+  flex: 1;
+}
+
+/* On s'occupe de la position du mot rue*/
+nav > ul > li > a {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* On s'occupe de la couleur des caractères de la rue et des proposition, une fois que rue à été choisi */
+li a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+}
+
+
+/* La position du titre*/
 H1 { text-align: center }
 
+/* La position du texte du tableau*/
 td { text-align: center }
 
-
+/* La couleur et la taille des contour du tableau*/
 td, th {
-    border: 1px solid black;
+    border: 1px solid rgb(16, 149, 140);
     padding: 15px;
 }
 
-  td, th {
-    border: 1px solid black;
-    padding: 15px;
-}
+
+ /* La position du tableau, le fond du tableau et le contour du cadre*/
+ .chaque_rue, .cyclable {
+  float: left; 
+  width: 50%; 
+  background: rgb(231, 229, 229);
+  border: 1px solid black;
+ }
+ 

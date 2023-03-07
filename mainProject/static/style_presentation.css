@@ -1,73 +1,73 @@
+/* On modifie l'image de l'ucl afin de la bien la mettre*/
+.navbar img {
+  width:25%;
+  flex:auto;
+}
 
+/* ************************* */
+.navbar {
+  color: rgb(29, 202, 50);
+}
 
-  
-  .navbar img {
-    width:25%;
-    flex:auto;
-  }
+/* On permet de mettre une plus belle mise en page*/
+.navbar ul {
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+  overflow: hidden;
+  width: 1250px;
+  color:rgb(4, 174, 89);
+  margin-top: 30px;
+  flex:auto;
+}
 
-  .navbar {
-    color: black;
-  }
-  
-  .navbar ul {
-    list-style-type: none;
-    margin: 0;
-    padding: 0;
-    overflow: hidden;
-    width: 1250px;
-    color:black;
-    margin-top: 30px;
-    flex:auto;
-  }
-  
-  .navbar li {
-    float: left;
-  }
-  
-  .navbar li a {
-    display: block;
-    color: black;
-    text-align: center;
-    padding: 14px 16px;
-    text-decoration: none;
-    width: 200px;
-    font-family: 'Karla', sans-serif;
-  }
-  
-  .navbar li a:hover{
-    background-color: black;
-    color:white;
-  }
-  
-  .navbar a {
-    text-decoration: none;
-    color: black;
-    font-weight: bold;
-    font-family:'Montserrat', sans-serif;
-  }
+/* On s'occupe de la position de barre de menu, ici, elle sera à gauche*/
+.navbar li {
+  float: left;
+}
 
+/* On s'occupe de tt ce qui est des caractères de la banche menu, couleur, taille, ..*/
+.navbar li a {
+  display: block;
+  color: rgb(0, 0, 0);
+  text-align: center;
+  padding: 14px 16px;
+  text-decoration: none;
+  width: 200px;
+  font-family: 'Karla', sans-serif;
+}
 
+/* On s'occupe de la couleur de fond et de caractère lorsqu'on met sa sourie sur le mot de son choix*/
+.navbar li a:hover{
+  background-color: rgb(162, 32, 32);
+  color:white;
+}
+
+/* On s'occupe de la couleur et de la taille des caractère de base de la base de menu*/
+.navbar a {
+  text-decoration: none;
+  color: rgb(0, 0, 0);
+  font-weight: bold;
+  font-family:'Montserrat', sans-serif;
+}
+
+/* La position du titre */
 H1 { text-align: center }
+
+/* La position du sous titre */
 h2 { text-align: center }
+
+/* La position du texte */
 P { text-align: center }
 
-
+/* Le fond et le texte de la page */
 body {
-    background-color: #2778F3; /* Le fond de la page */
-    color: black; /* Le texte de la page */
+    background-color: #2778F3; 
+    color: black;
 }
 
 
-.container {
-    margin-bottom: 10px;
-
-}
-
-.container p {
-    line-height: 1.4;
-}
-
+/* Changer la talle de la photo*/
 .nezuko {
     width: 300px;
     height: 300px;
@@ -77,7 +77,7 @@ body {
     display: block;  
 }
 ----------------
-
+/* Changer la talle de la photo*/
 .img1 {
     width: 300px;
     height: 300px;
@@ -88,6 +88,7 @@ body {
     display: block;
 }
 
+/* Changer la talle de la photo*/
 .Loan_Massonnet {
     width: 300px;
     height: 300px;
@@ -98,6 +99,7 @@ body {
     display: block;
 }
 
+/* Changer la talle de la photo*/
 .Nicolas_Hocq {
     width: 300px;
     height: 300px;
@@ -107,26 +109,12 @@ body {
     margin: auto;
     display: block;
 }
-------------------
-
-
-.Kris {
-    font-family:Arial, Helvetica, sans-serif;
-    background: white;
-    padding-top: 700px;
-    border-radius: 10px;
-    box-shadow: black;
-}
-
-.Kris {
-margin-bottom: 10px;
-
-}
 
 .Kris p {
-line-height: 1;
-}
+  line-height: 2;
+  }
 
+/* Changer la talle de la photo*/
 .Krisclasse {
 width: 300px;
 height: 300px;

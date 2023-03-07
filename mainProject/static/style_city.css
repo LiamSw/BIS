@@ -1,30 +1,30 @@
+/* On modifie l'image de l'ucl afin de la bien la mettre*/
 .navbar img {
     width:25%;
     flex:auto;
 }
 
-.navbar {
-    color: black;
-}
-
+/* On permet de mettre une plus belle mise en page*/
 .navbar ul {
     list-style-type: none;
     margin: 0;
     padding: 0;
     overflow: hidden;
     width: 1250px;
-    color:black;
+    color:rgb(4, 174, 89);
     margin-top: 30px;
     flex:auto;
 }
 
+/* On s'occupe de la position de barre de menu, ici, elle sera à gauche*/
 .navbar li {
     float: left;
 }
 
+/* On s'occupe de tt ce qui est des caractères de la banche menu, couleur, taille, ..*/
 .navbar li a {
     display: block;
-    color: black;
+    color: rgb(0, 0, 0);
     text-align: center;
     padding: 14px 16px;
     text-decoration: none;
@@ -32,26 +32,33 @@
     font-family: 'Karla', sans-serif;
 }
 
+/* On s'occupe de la couleur de fond et de caractère lorsqu'on met sa sourie sur le mot de son choix*/
 .navbar li a:hover{
-    background-color: black;
+    background-color: rgb(162, 32, 32);
     color:white;
 }
 
+/* On s'occupe de la couleur et de la taille des caractère de base de la base de menu*/
 .navbar a {
     text-decoration: none;
-    color: black;
+    color: rgb(0, 0, 0);
     font-weight: bold;
     font-family:'Montserrat', sans-serif;
 }
 
+/* On s'occupe de la taille du rectangle qui contient le menu déroulant*/
 :root{
     --la_hauteur-du_menu: 60px;
 }
+
+/* On s'occupe du tout, pour leur position et le style de caractère utilisé*/
 * {
     margin: 0px;
     padding: 0px;
     font-family: 'Montserrat', sans-serif;
 }
+
+/* On s'occupe de la taille de caratère de rue*/
 nav {
     width: 100%;
     font-size: 18px;
@@ -59,36 +66,38 @@ nav {
     top: 0;
 }
 
+/* On s'occupe des ombres et la couleur dans le cadre de rue */
 nav > ul {
     display: flex;
     text-align: center;
-    box-shadow: 0px 1px 2px 1px rgba(0,0,0,0.3);
+    box-shadow: 0px 1px 2px 1px rgba(0, 0, 0, 0.3);
     height: var(--la_hauteur-du_menu);
 }
    
-nav ul {
-    list-style-type: none;
-}
-  
+
+/* On s'occupe de la couleur de fond du menu déroulant*/
 nav > ul > li {
-    background-color: white;
+    background-color: rgb(255, 255, 255);
     position: relative;
     height: 100%;
     flex: 1;
 }
 
+/* On s'occupe de la position du mot rue*/
 nav > ul > li > a {
     position: absolute;
     top: 50%;
     left: 50%;
     transform: translate(-50%, -50%);
 }
-  
+
+/* On s'occupe de la couleur des caractères de la rue et des proposition, une fois que rue à été choisi */
 li a {
     text-decoration: none;
-    color: black;
+    color: rgb(0, 0, 0);
 }
-  
+
+/* On s'occupe de >, de la taille et de sa position */
 .le_menu_deroulant > a:after{
     content: '❯';
     font-size: 15px;
@@ -96,50 +105,42 @@ li a {
     display: inline-block;
 }
 
+/* On s'occupe de l'arrière plan lorsque le menu se déroule*/
 .le_sous-menu {
     margin-top: var(--la_hauteur-du_menu);
     width: 100%;
     text-align: left;
-    background-color: white;
+    background-color: rgb(255, 255, 255);
     border-radius: 2px;
     overflow: hidden;
     max-height: 0;
 }
-  
+
+/* On s'occupe de la position des propositions lorsque le menu se déroule */
 .le_sous-menu > li > a {
     height: 50px;
     padding-left: 20px;
     width: 100%;
     align-items: center;
-    display: flex;
+    display: flex;      
 }
 
+/* On s'occupe de la couleur du  mot rue lorsqu'on selectionne celui-ci */
 nav > ul > li:hover > a{
     color: #a90e0e;
 }
 
+/* On s'occupe de la couleur du mot qu'on selection après avoir choisi la rue, le menu se déroule et la possibilité qu'on selctionne la couleur en arrière plan change*/
 .le_sous-menu > li:hover {
     background-color: rgba(33, 105, 236, 0.3);
 }
-  
+
+/* On s'occupe de la couleur du mot qu'on selection après avoir choisi la rue, le menu se déroule et la possibilité qu'on selctionne la couleur du caractère change*/
 .le_sous-menu > li:hover > a {
     color: white;
 }
-  
-@keyframes rotation_de_la_fleche {
-    0% {
-        transform: rotate(0deg);
-    }
-    100%{
-        transform: rotate(90deg);
-    }
-}  
 
-.le_menu_deroulant:hover > a:after{
-    animation: rotationFleche 0.2s linear forwards;
-}
-
-
+/* Cela permet l'apparation du sous menu*/
 @keyframes apparitionSousMenu {
     0% {
         box-shadow: 0px 3px 3px 1px rgba(0,0,0,0);
@@ -155,17 +156,19 @@ nav > ul > li:hover > a{
     }
 }
 
+/* Le temps que le menu se déroule*/
 .le_menu_deroulant:hover > .le_sous-menu {
-    animation: apparitionSousMenu 1s forwards;
+    animation: apparitionSousMenu 5s forwards;
 }
 
+/* La position du titre*/
+H1 { text-align: center }
 
-    H1 { text-align: center }
-
-    td { text-align: center }
+/* La position du texte du tableau*/
+td { text-align: center }
     
-    
-    td, th {
-        border: 1px solid black;
-        padding: 15px;
-    }
+/* La couleur des lignes du tableau et la largueur du tableau*/    
+td, th {
+    border: 1px solid rgb(97, 101, 150);
+    padding: 15px;
+}
