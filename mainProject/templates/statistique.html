@@ -57,17 +57,16 @@
               <th>Ville</th>
               <th>Moyenne</th>
           </tr>
-            {% for element in nbrCyclist %}
+          {% for element in nbrCyclist %}
             <tr>
-                <td>Top n</td>
+                <td>Top {{ test.index(element)+1 }}</td>
                 <td>{{ element[1] }}</td>
                 <td>{{nbrCyclist[element] }}</td>
             </tr>
-            {% endfor %}
-            {% endblock %}
+          {% endfor %}
+        {% endblock %}
+            
       </table>
-    </p>
-
 </body>
   
 </html>
