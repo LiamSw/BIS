@@ -5,7 +5,6 @@ from flask import (
 bp = Blueprint('index', __name__)
 
 from mainProject.requests import *
-from mainProject.init_db import *
 
 
 # Define the routes code
