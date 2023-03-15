@@ -126,6 +126,3 @@ def getAllDataForStreet(connection):
             trafic = trafic[0].split('-')
 
     return dicti
-
-
-print(getCities(get_db_connection()))
