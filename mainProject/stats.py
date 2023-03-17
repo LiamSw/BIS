@@ -4,7 +4,7 @@ from flask import (
 
 bp = Blueprint('stats', __name__)
 
-from mainProject.requests import *
+from mainProject.my_requests import *
 
 @bp.route('/Statistique')
 def Statistique():
